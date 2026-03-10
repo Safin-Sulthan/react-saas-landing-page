@@ -1,0 +1,26 @@
+.cta {
+  padding: 100px 20px;
+  text-align: center;
+  background: #635bff;
+  color: white;
+}
+
+.cta h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.cta p {
+  margin-bottom: 30px;
+  opacity: 0.9;
+}
+
+.cta-btn {
+  background: white;
+  color: #635bff;
+  border: none;
+  padding: 14px 26px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}

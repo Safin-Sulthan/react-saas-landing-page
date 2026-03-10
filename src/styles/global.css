@@ -1,0 +1,10 @@
+:root {
+  --primary: #635bff;
+  --dark: #1f2937;
+  --light: #6b7280;
+  --bg: #f9fafb;
+}
+
+body {
+  background: var(--bg);
+}
